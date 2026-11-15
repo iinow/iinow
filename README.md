@@ -7,7 +7,7 @@
 
 ## 🆕 최근 작업
 
-**[lite-oc](https://iinow.github.io/#post)** : 서비스 열여덟 개로 돌던 오케스트레이션 서버를 실행 파일 하나로 줄였습니다.
+**[lite-oc](https://iinow.github.io/posts/lite-oc/)** : 서비스 열여덟 개로 돌던 오케스트레이션 서버를 실행 파일 하나로 줄였습니다.
 Go · Gin · Eino 에이전트 · SQLite · Next.js 내장 · Mac / Windows / Docker 배포
 
 ## 🧰 Skills
