@@ -1,14 +1,14 @@
 ## 👋 Joonha
 
-백엔드 개발자입니다. 서버를 만들고, 만든 걸 더 단순하게 고치는 일을 좋아합니다.
-요즘은 Go 와 LLM 에이전트를 붙들고 있습니다.
+Backend developer. I like building servers, and then making what I built simpler.
+These days I'm working with Go and LLM agents.
 
-**블로그 → [iinow.github.io](https://iinow.github.io/)**
+**Blog → [iinow.github.io](https://iinow.github.io/en/)** — [한국어](https://iinow.github.io/)
 
-## 🆕 최근 작업
+## 🆕 Recent work
 
-**[lite-oc](https://iinow.github.io/posts/lite-oc/)** : 서비스 열여덟 개로 돌던 오케스트레이션 서버를 실행 파일 하나로 줄였습니다.
-Go · Gin · Eino 에이전트 · SQLite · Next.js 내장 · Mac / Windows / Docker 배포
+**[lite-oc](https://iinow.github.io/en/posts/lite-oc/)**: cut an orchestration server that used to run on eighteen services down to a single executable.
+Go · Gin · Eino agents · SQLite · embedded Next.js · Mac / Windows / Docker deployment
 
 ## 🧰 Skills
 
@@ -22,7 +22,7 @@ Go · Gin · Eino 에이전트 · SQLite · Next.js 내장 · Mac / Windows / Do
 ## 📬 Connect
 
 <p align="left">
-  <a href="https://iinow.github.io/"><img src="https://img.shields.io/badge/Blog-1B1E3C?style=for-the-badge&logo=githubpages&logoColor=FFC93C"/></a>
+  <a href="https://iinow.github.io/en/"><img src="https://img.shields.io/badge/Blog-1B1E3C?style=for-the-badge&logo=githubpages&logoColor=FFC93C"/></a>
   <a href="https://devnot.tistory.com"><img src="https://img.shields.io/badge/Tistory-FF5A4A?style=for-the-badge&logoColor=white"/></a>
   <a href="mailto:dev.iinow.o@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
