@@ -7,6 +7,12 @@ These days I'm working with Go and LLM agents.
 
 ## 🆕 Recent work
 
+**[Spring Boot 4 HTTP service clients](https://iinow.github.io/en/posts/spring-boot-4-http-service-client/)**: calling APIs through an interface, without OpenFeign.
+`@HttpExchange` · `@ImportHttpServices` · service groups · RestClient
+
+**[Reloading AWS Secrets Manager secrets in Spring](https://iinow.github.io/en/posts/spring-aws-secrets-manager-reload/)**: picking up a changed secret without a restart.
+Spring Cloud AWS · `refresh` vs `restart_context` · polling period
+
 **[lite-oc](https://iinow.github.io/en/posts/lite-oc/)**: cut an orchestration server that used to run on eighteen services down to a single executable.
 Go · Gin · Eino agents · SQLite · embedded Next.js · Mac / Windows / Docker deployment
 
