@@ -1,0 +1,44 @@
+name: Activity report
+
+on:
+  workflow_dispatch:
+    inputs:
+      from:
+        description: '시작일 YYYY-MM-DD (비우면 종료일 기준 days 일 전)'
+        required: false
+      to:
+        description: '종료일 YYYY-MM-DD (비우면 오늘)'
+        required: false
+      days:
+        description: 'from 을 비웠을 때 조회할 일수'
+        required: false
+        default: '30'
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generate report
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FROM: ${{ inputs.from }}
+          TO: ${{ inputs.to }}
+          DAYS: ${{ inputs.days }}
+        run: |
+          args=(--user "$GITHUB_REPOSITORY_OWNER" --out report.md)
+          [ -n "$FROM" ] && args+=(--from "$FROM")
+          [ -n "$TO" ] && args+=(--to "$TO")
+          [ -n "$DAYS" ] && args+=(--days "$DAYS")
+          node scripts/report.mjs "${args[@]}"
+          cat report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: activity-report
+          path: report.md
